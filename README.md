@@ -318,3 +318,6 @@ public class OtherController extends JfxComponent<BorderPane> {
 ```
 
 Ici nous avons un composant *OtherController* qui va charger dans sa méthode *onInit(...)* le composant *MainController* et ajouter le root node de ce dernier dans le centre de sont *BorderPane* qui est son propre root node.
+
+# date
+01/12/2026
